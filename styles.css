@@ -228,7 +228,14 @@ body {
     font-size: 1.2rem;
     color: var(--secondary-blue);
     font-weight: 700;
-    margin-bottom: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.education-status {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    font-weight: 500;
+    margin-bottom: 1rem;
 }
 
 .education-highlights h4 {
@@ -393,6 +400,30 @@ body {
     transform: scale(1.05);
 }
 
+.skill-tag.proficient {
+    background-color: #dbeafe;
+    color: #1e40af;
+    border-left: 3px solid #1e40af;
+}
+
+.skill-tag.intermediate {
+    background-color: #fef3c7;
+    color: #92400e;
+    border-left: 3px solid #f59e0b;
+}
+
+.skill-tag.basic {
+    background-color: #f3f4f6;
+    color: #374151;
+    border-left: 3px solid #6b7280;
+}
+
+.skill-tag.soft-skill {
+    background-color: #f3e8ff;
+    color: #6b21a8;
+    border-left: 3px solid #9333ea;
+}
+
 /* ===== Projects Section ===== */
 .projects-grid {
     display: grid;
@@ -458,6 +489,14 @@ body {
     font-weight: 500;
 }
 
+.project-type {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: var(--secondary-blue);
+    font-weight: 600;
+    font-style: italic;
+}
+
 /* ===== Volunteer Section ===== */
 .volunteer-list {
     max-width: 900px;
@@ -512,8 +551,25 @@ body {
 
 .contact-text {
     font-size: 1.2rem;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     color: var(--text-gray);
+}
+
+.contact-details {
+    background-color: var(--off-white);
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--secondary-blue);
+}
+
+.contact-details p {
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+    color: var(--text-dark);
+}
+
+.contact-details p:last-child {
+    margin-bottom: 0;
 }
 
 .contact-links {
